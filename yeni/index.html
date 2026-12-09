@@ -1,0 +1,901 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="/images/img-1-344cb52f.png">
+<title>Kastamonu Elektrik</title>
+<meta name="description" content="Kastamonu'da elektrik taahhüt, tesisat, pano, otomasyon, LED aydınlatma, güvenlik kamerası ve Teksan yetkili bayi jeneratör satış ve servisi.">
+<link rel="canonical" href="https://www.kastamonuelektrik.com/">
+<link rel="apple-touch-icon" href="/images/img-1-344cb52f.png">
+<link rel="preload" href="/fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<meta name="robots" content="noindex">
+<style>
+@font-face{font-family:"Space Grotesk Variable";font-style:normal;font-display:swap;font-weight:300 700;src:url(/fonts/space-grotesk-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Space Grotesk Variable";font-style:normal;font-display:swap;font-weight:300 700;src:url(/fonts/space-grotesk-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Manrope Variable";font-style:normal;font-display:swap;font-weight:300 700;src:url(/fonts/manrope-latin-ext-wght-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:"Manrope Variable";font-style:normal;font-display:swap;font-weight:300 700;src:url(/fonts/manrope-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+
+:root{
+  --night:#060b14; --night2:#0b1424; --night3:#111d33; --line-d:rgba(255,255,255,.09);
+  --paper:#f2f4ef; --paper2:#e8ebe4; --card:#ffffff; --ink:#0a1220; --muted:#5b6676; --muted-d:#93a0b4;
+  --volt:#7ed321; --volt2:#65b632; --volt-d:#4f9824; --sky:#38bdf8;
+  --r:22px; --rs:14px;
+  --f-d:"Space Grotesk Variable","Space Grotesk",system-ui,sans-serif;
+  --f-b:"Manrope Variable","Manrope",system-ui,sans-serif;
+  --base:"https://www.kastamonuelektrik.com";
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:var(--f-b);background:var(--paper);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+.ico{width:1em;height:1em;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+h1,h2,h3,h4{font-family:var(--f-d);letter-spacing:-.03em;line-height:1.05;font-weight:600}
+
+/* ---------- NAV ---------- */
+.nav{position:fixed;top:14px;left:0;right:0;z-index:50;pointer-events:none}
+.nav .in{pointer-events:auto;display:flex;align-items:center;gap:8px;width:min(1240px,100% - 24px);margin:auto;padding:8px 8px 8px 18px;border-radius:999px;background:rgba(8,14,26,.62);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border:1px solid rgba(255,255,255,.1);color:#fff;transition:background .3s}
+.nav.scrolled .in{background:rgba(8,14,26,.86)}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--f-d);font-weight:700;letter-spacing:-.02em;font-size:17px;white-space:nowrap}
+.brand .mk{width:38px;height:38px;border-radius:11px;background:#fff;display:grid;place-items:center;box-shadow:0 0 0 1px rgba(10,18,32,.08);flex:none}
+.brand .mk img{width:34px;height:34px;object-fit:contain}
+.brand small{display:block;font-family:var(--f-b);font-weight:600;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d);line-height:1}
+.brand b{display:block;line-height:1.1}
+.links{display:flex;gap:2px;margin-left:auto}
+.links a{padding:9px 14px;border-radius:999px;font-size:14.5px;font-weight:600;color:#cfd7e3;transition:.2s}
+.links a:hover{background:rgba(255,255,255,.08);color:#fff}
+.nav .cta{display:inline-flex;align-items:center;gap:8px;background:var(--volt);color:var(--night);font-weight:700;font-size:14.5px;padding:10px 18px;border-radius:999px;white-space:nowrap;transition:.2s}
+.nav .cta:hover{background:#9be84a}
+.burger{display:none;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.08);color:#fff;place-items:center;cursor:pointer}
+.burger .ico{width:20px;height:20px}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;background:var(--night);color:#fff;padding:150px 0 0;overflow:hidden;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-2;
+  background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
+  background-size:64px 64px;mask-image:radial-gradient(ellipse 80% 70% at 60% 30%,#000 30%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse 80% 70% at 60% 30%,#000 30%,transparent 75%)}
+.hero:after{content:"";position:absolute;z-index:-1;width:900px;height:900px;right:-260px;top:-320px;border-radius:50%;background:radial-gradient(circle,rgba(126,211,33,.22),rgba(56,189,248,.08) 45%,transparent 70%);filter:blur(10px)}
+.hero-g{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 8px;border-radius:999px;background:rgba(255,255,255,.06);border:1px solid var(--line-d);font-size:13.5px;font-weight:600;color:#d7dee9}
+.chip .dot{width:22px;height:22px;border-radius:50%;background:rgba(126,211,33,.16);display:grid;place-items:center}
+.chip .dot:after{content:"";width:8px;height:8px;border-radius:50%;background:var(--volt);box-shadow:0 0 0 0 rgba(126,211,33,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 8px rgba(126,211,33,0)}100%{box-shadow:0 0 0 0 rgba(126,211,33,0)}}
+.hero h1{font-size:clamp(44px,6.6vw,92px);margin:26px 0 24px;font-weight:600;letter-spacing:-.045em;line-height:.98}
+.hero h1 .g{background:linear-gradient(92deg,var(--volt) 10%,#c4f37a 55%,var(--sky));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:clamp(16px,1.35vw,19px);color:#aab6c7;max-width:600px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.b{display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;font-weight:700;font-size:15.5px;transition:.25s;border:1px solid transparent;cursor:pointer;font-family:inherit}
+.b .ico{width:19px;height:19px}
+.b-volt{background:var(--volt);color:var(--night)}
+.b-volt:hover{background:#9be84a;transform:translateY(-2px);box-shadow:0 12px 30px -10px rgba(126,211,33,.6)}
+.b-ghost{border-color:rgba(255,255,255,.18);color:#fff}
+.b-ghost:hover{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.35)}
+.b-dark{background:var(--ink);color:#fff}
+.b-dark:hover{background:#1b2840;transform:translateY(-2px)}
+.b-line{border-color:rgba(10,18,32,.2);color:var(--ink)}
+.b-line:hover{border-color:var(--ink)}
+
+.hero-v{position:relative}
+.gen-card{position:relative;border-radius:28px;background:#fff;padding:58px 22px 30px;overflow:hidden;box-shadow:0 40px 80px -30px rgba(0,0,0,.7);transform:rotate(1.5deg)}
+.gen-card .crop{aspect-ratio:851/474;overflow:hidden}
+.gen-card img{width:106.58%;height:auto;max-width:none;margin:-17.74% 0 0 -3.41%}
+.gen-card .lbl{position:absolute;left:22px;top:20px;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--volt-d)}
+.float{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 16px 12px 12px;border-radius:18px;background:rgba(12,20,36,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.12);box-shadow:0 20px 40px -15px rgba(0,0,0,.6);animation:bob 6s ease-in-out infinite}
+.float .i{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(126,211,33,.15);color:var(--volt)}
+.float .i .ico{width:21px;height:21px}
+.float b{display:block;font-family:var(--f-d);font-size:20px;line-height:1.1;letter-spacing:-.02em}
+.float span{font-size:12.5px;color:var(--muted-d)}
+.f1{left:-46px;top:34%}
+.f2{right:-22px;bottom:-26px;animation-delay:-3s}
+.f2 .i{background:rgba(56,189,248,.15);color:var(--sky)}
+@keyframes bob{50%{transform:translateY(-10px)}}
+
+.trust{display:grid;grid-template-columns:repeat(4,1fr);margin-top:90px;border-top:1px solid var(--line-d)}
+.trust div{padding:26px 24px 30px;border-right:1px solid var(--line-d);display:flex;gap:14px;align-items:flex-start}
+.trust div:last-child{border-right:0}
+.trust .ico{width:24px;height:24px;color:var(--volt);margin-top:3px}
+.trust b{display:block;font-family:var(--f-d);font-weight:600;font-size:17px;letter-spacing:-.01em}
+.trust span{font-size:13.5px;color:var(--muted-d)}
+
+/* ticker */
+.ticker{background:var(--volt);color:var(--night);overflow:hidden;padding:16px 0;font-family:var(--f-d);font-weight:600;font-size:clamp(18px,2vw,24px);letter-spacing:-.01em;white-space:nowrap}
+.ticker .t{display:inline-flex;gap:34px;animation:mq 40s linear infinite;padding-right:34px}
+.ticker .t span{display:inline-flex;align-items:center;gap:34px}
+.ticker .t span:after{content:"✦";font-size:.7em}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- SECTIONS ---------- */
+section{padding:120px 0}
+.eyb{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--volt-d)}
+.eyb:before{content:"";width:26px;height:2px;background:currentColor}
+.dark .eyb{color:var(--volt)}
+.sh{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end;margin-bottom:56px}
+.sh h2{font-size:clamp(36px,4.6vw,64px);margin-top:16px}
+.sh p{color:var(--muted);font-size:17.5px;max-width:480px;justify-self:end}
+.dark{background:var(--night);color:#fff}
+.dark .sh p{color:var(--muted-d)}
+
+/* services bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.sv{position:relative;background:var(--card);border-radius:var(--r);padding:28px;border:1px solid rgba(10,18,32,.06);transition:.35s cubic-bezier(.2,.7,.2,1);overflow:hidden;display:flex;flex-direction:column}
+.sv:hover{transform:translateY(-4px);box-shadow:0 26px 50px -28px rgba(10,18,32,.35)}
+.sv .n{position:absolute;right:24px;top:22px;font-family:var(--f-d);font-size:14px;font-weight:600;color:#b4bcc7}
+.sv .ic{width:52px;height:52px;border-radius:16px;background:var(--paper);display:grid;place-items:center;color:var(--volt-d);margin-bottom:auto;transition:.35s}
+.sv .ic .ico{width:26px;height:26px}
+.sv:hover .ic{background:var(--volt);color:var(--night);transform:rotate(-6deg)}
+.sv h3{font-size:22px;margin:42px 0 10px;letter-spacing:-.02em}
+.sv p{color:var(--muted);font-size:15px;line-height:1.55}
+.sv.big{grid-column:span 2;grid-row:span 2;background:var(--night);color:#fff;border:0;padding:36px;isolation:isolate}
+.sv.big:after{content:"";position:absolute;z-index:-1;right:-120px;bottom:-140px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(126,211,33,.35),transparent 65%)}
+.sv.big .ic{background:rgba(255,255,255,.08);color:var(--volt);width:64px;height:64px}
+.sv.big .ic .ico{width:32px;height:32px}
+.sv.big h3{font-size:clamp(30px,3vw,42px);margin-top:auto;padding-top:60px}
+.sv.big p{color:#aab6c7;font-size:17px;max-width:440px}
+.sv.big .n{color:#3d4a60}
+.sv.big .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.sv.big .tags span{font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px;border:1px solid var(--line-d);color:#cfd7e3}
+.sv.wide{grid-column:span 2}
+.sv.wide.alert{background:linear-gradient(135deg,#fff,#f0f9e6)}
+.sv.alert .ic{background:#fde8e8;color:#dc2626}
+.sv.gen{grid-column:1/-1;flex-direction:row;align-items:center;gap:32px;background:var(--volt);border:0;padding:30px 36px}
+.sv.gen .ic{background:var(--night);color:var(--volt);margin:0}
+.sv.gen h3{margin:0 0 6px;font-size:26px}
+.sv.gen p{color:#1f3a0a;font-size:16px;max-width:720px}
+.sv.gen .b{margin-left:auto}
+.sv.gen .n{color:#3f7a17}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.st{position:relative;padding:30px 26px 32px;border-radius:var(--r);background:var(--night2);border:1px solid var(--line-d);transition:.3s}
+.st:hover{border-color:rgba(126,211,33,.45);background:var(--night3)}
+.st .k{font-family:var(--f-d);font-size:64px;font-weight:600;line-height:1;letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.22);margin-bottom:34px}
+.st:hover .k{-webkit-text-stroke-color:var(--volt)}
+.st h3{font-size:22px;margin-bottom:10px}
+.st p{color:var(--muted-d);font-size:15px}
+.st .ico{position:absolute;right:24px;top:30px;width:26px;height:26px;color:var(--volt)}
+.why{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.why div{display:flex;gap:18px;align-items:center;padding:24px 26px;border-radius:var(--r);background:linear-gradient(135deg,rgba(126,211,33,.12),rgba(56,189,248,.05));border:1px solid rgba(126,211,33,.2)}
+.why .ico{width:34px;height:34px;color:var(--volt)}
+.why b{font-family:var(--f-d);font-size:19px;display:block;letter-spacing:-.01em}
+.why span{color:var(--muted-d);font-size:14.5px}
+
+/* gens */
+.gens{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gc{background:var(--card);border-radius:var(--r);border:1px solid rgba(10,18,32,.06);overflow:hidden;display:flex;flex-direction:column;transition:.35s cubic-bezier(.2,.7,.2,1)}
+.gc:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(10,18,32,.4)}
+.gc .im{position:relative;aspect-ratio:4/3;background:radial-gradient(circle at 50% 60%,#fff 0,#eef1ea 70%);display:grid;place-items:center;padding:22px}
+.gc .im{overflow:hidden}
+.gc .im img{position:absolute;inset:46px 22px 18px;width:calc(100% - 44px);height:calc(100% - 64px);object-fit:contain;transition:.5s}
+.gc:hover .im img{transform:scale(1.06)}
+.gc .tag{z-index:1;position:absolute;left:14px;top:14px;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:6px 10px;border-radius:999px;background:var(--night);color:#fff}
+.gc .bd{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.gc h3{font-size:26px;letter-spacing:-.03em}
+.gc .pw{display:flex;align-items:baseline;gap:6px;margin:6px 0 16px}
+.gc .pw b{font-family:var(--f-d);font-size:40px;font-weight:600;letter-spacing:-.04em;color:var(--volt-d)}
+.gc .pw span{font-weight:700;color:var(--muted)}
+.gc dl{display:grid;grid-template-columns:auto 1fr;gap:7px 14px;font-size:13.5px;border-top:1px dashed #d6dbd2;padding-top:14px;margin-bottom:20px}
+.gc dt{color:var(--muted)}
+.gc dd{font-weight:600;text-align:right}
+.gc .b{margin-top:auto;justify-content:center;padding:13px 18px;font-size:14.5px}
+.callout{margin-top:16px;display:flex;align-items:center;gap:24px;padding:28px 32px;border-radius:var(--r);background:var(--ink);color:#fff;flex-wrap:wrap}
+.callout h3{font-size:24px}
+.callout p{color:var(--muted-d);font-size:15px}
+.callout .b{margin-left:auto}
+
+/* dizel */
+.dz{position:relative;overflow:hidden;isolation:isolate}
+.dz:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 60% 80% at 100% 0,rgba(56,189,248,.14),transparent 60%),radial-gradient(ellipse 50% 60% at 0 100%,rgba(126,211,33,.12),transparent 60%)}
+.dz-g{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.big-num{font-family:var(--f-d);font-weight:600;letter-spacing:-.06em;line-height:.9;font-size:clamp(64px,10vw,150px)}
+.big-num small{font-size:.32em;letter-spacing:-.02em;color:var(--muted-d);margin-left:6px}
+.big-num .ar{color:var(--volt);font-size:.6em;vertical-align:.18em;margin:0 .1em}
+.dz h2{font-size:clamp(30px,3.4vw,46px);margin:22px 0 18px}
+.dz .lead{color:#aab6c7;font-size:17px;max-width:520px}
+.ul{list-style:none;margin:26px 0 32px;display:grid;gap:12px}
+.ul li{display:flex;gap:12px;align-items:flex-start;color:#d7dee9}
+.ul .ico{width:22px;height:22px;color:var(--volt);margin-top:1px}
+.ranges{display:grid;gap:12px}
+.rg{display:grid;grid-template-columns:150px 1fr auto;gap:20px;align-items:center;padding:22px 24px;border-radius:var(--rs);background:rgba(255,255,255,.04);border:1px solid var(--line-d);transition:.3s}
+.rg:hover{background:rgba(126,211,33,.08);border-color:rgba(126,211,33,.4);transform:translateX(6px)}
+.rg b{font-family:var(--f-d);font-size:22px;letter-spacing:-.02em;font-weight:600}
+.rg b small{font-size:13px;color:var(--muted-d);font-weight:500;letter-spacing:0}
+.rg .bar{height:8px;border-radius:9px;background:rgba(255,255,255,.08);overflow:hidden}
+.rg .bar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,var(--volt),var(--sky))}
+.rg .c{font-size:14px;color:var(--muted-d);white-space:nowrap}
+.rg .c strong{color:#fff;font-family:var(--f-d);font-size:18px}
+.brands{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.brands span{padding:8px 14px;border-radius:999px;border:1px solid var(--line-d);font-size:13.5px;font-weight:600;color:#cfd7e3}
+
+/* kurumsal */
+.ab{display:grid;grid-template-columns:1.05fr .95fr;gap:20px}
+.ab-l{padding:44px;border-radius:var(--r);background:var(--card);border:1px solid rgba(10,18,32,.06)}
+.ab-l h2{font-size:clamp(32px,3.6vw,50px);margin:16px 0 22px}
+.ab-l p{color:var(--muted);font-size:16.5px;margin-bottom:14px}
+.ab-f{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+.ab-f div{padding:20px;border-radius:var(--rs);background:var(--paper)}
+.ab-f .ico{width:26px;height:26px;color:var(--volt-d);margin-bottom:12px}
+.ab-f b{display:block;font-family:var(--f-d);font-size:17.5px;letter-spacing:-.01em;margin-bottom:4px}
+.ab-f span{font-size:14px;color:var(--muted)}
+.ab-r{padding:44px;border-radius:var(--r);background:var(--night);color:#fff;position:relative;overflow:hidden;isolation:isolate;display:flex;flex-direction:column}
+.ab-r:after{content:"";position:absolute;z-index:-1;inset:auto -80px -120px auto;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.25),transparent 65%)}
+.ab-r h3{font-size:28px}
+.ab-r .sub{color:var(--volt);font-weight:600;font-size:14.5px;margin:6px 0 24px}
+.ab-r ol{list-style:none;counter-reset:a;display:grid}
+.ab-r li{counter-increment:a;display:flex;gap:16px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line-d);color:#d7dee9;font-weight:500}
+.ab-r li:before{content:counter(a,decimal-leading-zero);font-family:var(--f-d);font-size:13px;color:var(--muted-d);width:22px}
+.ab-r .map{margin-top:auto;padding-top:26px;display:flex;align-items:center;gap:10px;color:var(--volt);font-weight:700}
+
+/* refs */
+.refs{background:var(--paper2);overflow:hidden}
+.mq{display:flex;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq + .mq{margin-top:16px}
+.mq .t{display:flex;gap:16px;padding-right:16px;animation:mq 55s linear infinite;flex:none}
+.mq.rev .t{animation-direction:reverse}
+.mq:hover .t{animation-play-state:paused}
+.lg{width:230px;height:130px;flex:none;border-radius:var(--rs);background:#fff;display:grid;grid-template-rows:1fr auto;padding:16px 18px 12px;border:1px solid rgba(10,18,32,.06);transition:.3s}
+.lg img{max-height:64px;max-width:150px;margin:auto;object-fit:contain;filter:grayscale(1);opacity:.75;transition:.3s}
+.lg:hover img{filter:none;opacity:1}
+.lg span{font-size:11.5px;font-weight:600;color:var(--muted);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* contact */
+.ct-g{display:grid;grid-template-columns:.95fr 1.05fr;gap:20px}
+.ct-l h2{font-size:clamp(38px,5vw,72px);margin:16px 0 18px}
+.ct-l p{color:var(--muted-d);font-size:17px;max-width:460px}
+.cl{display:grid;gap:10px;margin-top:34px}
+.cl a,.cl div{display:flex;gap:16px;align-items:center;padding:18px 20px;border-radius:var(--rs);background:var(--night2);border:1px solid var(--line-d);transition:.25s}
+.cl a:hover{border-color:rgba(126,211,33,.45);background:var(--night3)}
+.cl .i{width:46px;height:46px;border-radius:13px;display:grid;place-items:center;background:rgba(126,211,33,.12);color:var(--volt);flex:none}
+.cl .i .ico{width:22px;height:22px}
+.cl small{display:block;color:var(--muted-d);font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.cl b{font-family:var(--f-d);font-size:19px;font-weight:600;letter-spacing:-.01em;word-break:break-word}
+.cl .ar{margin-left:auto;color:var(--muted-d)}
+.form{padding:40px;border-radius:28px;background:#fff;color:var(--ink)}
+.form h3{font-size:30px;margin-bottom:6px}
+.form>p{color:var(--muted);margin-bottom:26px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fl{display:flex;flex-direction:column;gap:7px}
+.fl.full{grid-column:1/-1}
+.fl label{font-size:13px;font-weight:700;color:#3b4656}
+.fl input,.fl select,.fl textarea{font:inherit;font-size:15.5px;padding:14px 16px;border-radius:13px;border:1.5px solid #e1e5dc;background:var(--paper);color:var(--ink);transition:.2s;width:100%}
+.fl textarea{min-height:120px;resize:vertical}
+.fl :focus{outline:0;border-color:var(--volt2);background:#fff;box-shadow:0 0 0 4px rgba(126,211,33,.18)}
+.form .b{width:100%;justify-content:center;margin-top:18px;padding:17px}
+.form .note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:12px}
+.hours{display:flex;align-items:center;gap:10px;margin-top:18px;font-size:14px;color:var(--muted-d)}
+.hours .ico{color:var(--volt);width:18px;height:18px}
+
+/* footer */
+footer{background:var(--night);color:#cfd7e3;padding:80px 0 30px;border-top:1px solid var(--line-d);overflow:hidden}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+.ft h4{font-family:var(--f-b);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-d);margin-bottom:16px;font-weight:700}
+.ft a{display:block;padding:4px 0;color:#cfd7e3;font-size:15px}
+.ft a:hover{color:var(--volt)}
+.ft a.brand{display:flex;color:#fff;padding:0}
+.ft p{color:var(--muted-d);font-size:15px;max-width:340px;margin-top:16px}
+.teks{display:inline-flex;align-items:center;gap:12px;margin-top:22px;padding:10px 16px;border-radius:12px;background:#fff}
+.teks img{height:24px;width:auto}
+.teks span{font-size:12px;font-weight:700;color:var(--ink)}
+.wm{font-family:var(--f-d);font-weight:700;letter-spacing:-.06em;line-height:.8;font-size:clamp(34px,9.6vw,136px);margin:70px 0 24px;white-space:nowrap;color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.14);text-align:center}
+.wm .idot{position:relative;display:inline-block}
+.wm .idot:after{content:attr(data-c);position:absolute;left:0;top:0;color:var(--volt);-webkit-text-stroke:1.2px var(--volt);clip-path:inset(-60% -30% 97% -30%);transform:scale(.68);transform-origin:50% -10%}
+.cp{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;font-size:13.5px;color:#6c7a90;border-top:1px solid var(--line-d);padding-top:24px}
+
+/* floating actions */
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;display:flex;gap:10px}
+.fab a{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);transition:.25s}
+.fab a:hover{transform:scale(1.08)}
+.fab .wa{background:#25d366;color:#fff}
+.fab .ph{background:var(--night);color:var(--volt);display:none}
+.fab .ico{width:25px;height:25px}
+
+/* toast */
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,140%);z-index:60;background:var(--night);color:#fff;padding:14px 20px;border-radius:14px;font-weight:600;font-size:14.5px;transition:.4s;box-shadow:0 20px 40px -10px rgba(0,0,0,.5);border:1px solid rgba(126,211,33,.4);max-width:calc(100% - 32px);opacity:0;visibility:hidden}
+.toast.on{transform:translate(-50%,0);opacity:1;visibility:visible}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+
+/* mobile menu */
+.mm{position:fixed;inset:0;z-index:45;background:rgba(6,11,20,.97);backdrop-filter:blur(10px);display:flex;flex-direction:column;justify-content:center;padding:100px 28px 40px;gap:6px;opacity:0;pointer-events:none;transition:.3s}
+.mm.on{opacity:1;pointer-events:auto}
+.mm a{font-family:var(--f-d);font-size:38px;font-weight:600;letter-spacing:-.03em;color:#fff;padding:4px 0}
+.mm a:hover{color:var(--volt)}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width:1100px){
+  .links{display:none}
+  .burger{display:grid}
+  .nav .cta{margin-left:auto}
+  .gens{grid-template-columns:repeat(2,1fr)}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .sv.big{grid-row:auto}
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  section{padding:84px 0}
+  .hero{padding-top:120px}
+  .hero-g,.dz-g,.ab,.ct-g,.sh{grid-template-columns:1fr}
+  .sh{gap:14px;margin-bottom:36px}
+  .sh p{justify-self:start}
+  .hero-v{max-width:460px;margin:10px auto 0;width:100%}
+  .f1{left:-6px}
+  .f2{right:-6px}
+  .trust{grid-template-columns:1fr 1fr;margin-top:70px}
+  .trust div:nth-child(2){border-right:0}
+  .trust div:nth-child(-n+2){border-bottom:1px solid var(--line-d)}
+  .ft{grid-template-columns:1fr 1fr}
+  .ft>div:first-child{grid-column:1/-1}
+  .why{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{font-size:15px}
+  .w{width:calc(100% - 32px)}
+  .nav{top:10px}
+  .nav .in{padding:6px 6px 6px 12px}
+  .brand{font-size:15px}
+  .brand .mk{width:34px;height:34px}
+  .brand .mk img{width:30px;height:30px}
+  .nav .cta{padding:9px 14px;font-size:13.5px}
+  .nav .cta .ico{display:none}
+  .burger{width:38px;height:38px}
+  .hero h1{margin:20px 0 18px}
+  .btns{gap:10px}
+  .btns .b{flex:1 1 0;justify-content:center;padding:14px 12px;font-size:14.5px}
+  .btns .b-volt{flex-basis:100%}
+  .cl b{font-size:16.5px}
+  .gen-card{padding:44px 14px 20px}
+  .gen-card{border-radius:22px}
+  .float{padding:9px 12px 9px 9px;gap:9px;border-radius:14px}
+  .float .i{width:34px;height:34px}
+  .float b{font-size:16px}
+  .float span{font-size:11px}
+  .f1{top:auto;bottom:38%}
+  .trust div{padding:18px 12px 20px 0;gap:10px;flex-direction:column}
+  .trust div:nth-child(even){padding-left:16px}
+  .trust b{font-size:15px}
+  .trust span{font-size:12.5px}
+  .ticker{padding:12px 0}
+  /* services: compact 2-col */
+  .bento{gap:10px}
+  .sv{padding:18px;border-radius:18px}
+  .sv .n{display:none}
+  .sv .ic{width:42px;height:42px;border-radius:12px}
+  .sv .ic .ico{width:21px;height:21px}
+  .sv h3{font-size:16.5px;margin:18px 0 6px}
+  .sv p{font-size:13px;line-height:1.45}
+  .sv.big{padding:24px}
+  .sv.big h3{font-size:28px;padding-top:30px}
+  .sv.big p{font-size:15px}
+  .sv.big .tags{display:none}
+  .sv.gen{flex-direction:column;align-items:flex-start;gap:14px;padding:24px}
+  .sv.gen h3{font-size:21px}
+  .sv.gen p{font-size:14px}
+  .sv.gen .b{margin:0}
+  /* steps scroller */
+  .steps{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-inline:-16px;padding:0 16px 6px;scrollbar-width:none}
+  .steps::-webkit-scrollbar{display:none}
+  .st{flex:0 0 76%;scroll-snap-align:start;padding:24px 22px}
+  .st .k{font-size:48px;margin-bottom:22px}
+  /* gens scroller */
+  .gens{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-16px;padding:0 16px 10px;scrollbar-width:none}
+  .gens::-webkit-scrollbar{display:none}
+  .gc{flex:0 0 80%;scroll-snap-align:start}
+  .gc:hover{transform:none}
+  .callout{padding:24px}
+  .callout .b{margin:0;width:100%;justify-content:center}
+  .rg{grid-template-columns:1fr auto;gap:10px 14px;padding:18px}
+  .rg .bar{grid-column:1/-1;grid-row:2}
+  .ab-l,.ab-r{padding:28px 22px}
+  .ab-f{grid-template-columns:1fr}
+  .lg{width:170px;height:104px;padding:12px 12px 8px}
+  .lg img{max-height:50px;max-width:120px}
+  .form{padding:26px 20px;border-radius:22px}
+  .fg{grid-template-columns:1fr}
+  .ft{grid-template-columns:1fr 1fr;gap:28px}
+  .wm{margin:50px 0 18px}
+  .fab{right:12px;bottom:12px;gap:8px}
+  .fab a{width:50px;height:50px}
+  .fab .ph{display:grid}
+}
+
+/* ===== AÇIK TEMA ===== */
+:root{--paper:#f6f8f3;--paper2:#eef2ea;--line-l:rgba(10,18,32,.09);--sky:#0ea5e9}
+body{background:var(--paper)}
+.nav .in{background:rgba(255,255,255,.78);border-color:rgba(10,18,32,.08);color:var(--ink);box-shadow:0 10px 30px -18px rgba(10,18,32,.35)}
+.nav.scrolled .in{background:rgba(255,255,255,.94)}
+.brand small{color:var(--muted)}
+.links a{color:#3b4656}
+.links a:hover{background:rgba(10,18,32,.05);color:var(--ink)}
+.burger{background:rgba(10,18,32,.06);color:var(--ink)}
+.mm{background:rgba(255,255,255,.98)}
+.mm a{color:var(--ink)}
+.mm a:hover{color:var(--volt-d)}
+
+.hero{background:linear-gradient(180deg,#ffffff 0%,#f3f7ee 100%);color:var(--ink)}
+.hero:before{background-image:linear-gradient(rgba(10,18,32,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(10,18,32,.05) 1px,transparent 1px)}
+.hero:after{background:radial-gradient(circle,rgba(126,211,33,.28),rgba(14,165,233,.10) 45%,transparent 70%)}
+.chip{background:#fff;border-color:var(--line-l);color:#2b3644;box-shadow:0 6px 18px -12px rgba(10,18,32,.3)}
+.hero h1 .g{background:linear-gradient(92deg,#4f9824 5%,#65b632 45%,#0e8fd0);-webkit-background-clip:text;background-clip:text}
+.hero .lead{color:var(--muted)}
+.b-ghost{border-color:rgba(10,18,32,.16);color:var(--ink);background:#fff}
+.b-ghost:hover{background:#fff;border-color:var(--ink)}
+.gen-card{box-shadow:0 40px 80px -36px rgba(10,18,32,.35);border:1px solid var(--line-l)}
+.float{background:rgba(255,255,255,.92);border-color:var(--line-l);box-shadow:0 20px 40px -18px rgba(10,18,32,.35);color:var(--ink)}
+.float span{color:var(--muted)}
+.float .i{background:#eaf6dc;color:var(--volt-d)}
+.f2 .i{background:#e0f2fe;color:#0284c7}
+.trust{border-top-color:var(--line-l)}
+.trust div{border-right-color:var(--line-l)}
+.trust div:nth-child(-n+2){border-bottom-color:var(--line-l)}
+.trust .ico{color:var(--volt-d)}
+.trust span{color:var(--muted)}
+
+.dark{background:#fff;color:var(--ink)}
+.dark .eyb{color:var(--volt-d)}
+.dark .sh p{color:var(--muted)}
+
+.sv.big{background:linear-gradient(150deg,#eaf6dc 0%,#f8fcf3 60%,#fff 100%);color:var(--ink);border:1px solid #d7ebc1}
+.sv.big:after{background:radial-gradient(circle,rgba(126,211,33,.35),transparent 65%)}
+.sv.big .ic{background:var(--volt);color:var(--night)}
+.sv.big p{color:#3e4a5a}
+.sv.big .n{color:#9fb88a}
+.sv.big .tags span{border-color:#cfe5b5;color:#3e5a22;background:rgba(255,255,255,.7)}
+
+.st{background:var(--paper);border-color:var(--line-l)}
+.st:hover{background:#fff;border-color:rgba(101,182,50,.5);box-shadow:0 24px 50px -30px rgba(10,18,32,.3)}
+.st .k{-webkit-text-stroke-color:rgba(10,18,32,.2)}
+.st:hover .k{-webkit-text-stroke-color:var(--volt-d)}
+.st p{color:var(--muted)}
+.st .ico{color:var(--volt-d)}
+.why div{background:linear-gradient(135deg,#eef8e3,#f2f9fd);border-color:#d7ebc1}
+.why .ico{color:var(--volt-d)}
+.why span{color:var(--muted)}
+
+.callout{background:linear-gradient(120deg,#eaf6dc,#e6f4fb);color:var(--ink);border:1px solid #d7ebc1}
+.callout p{color:var(--muted)}
+
+.dz{background:linear-gradient(180deg,#ffffff,#f1f6ec)}
+.dz:before{background:radial-gradient(ellipse 60% 80% at 100% 0,rgba(14,165,233,.10),transparent 60%),radial-gradient(ellipse 50% 60% at 0 100%,rgba(126,211,33,.14),transparent 60%)}
+.big-num small{color:var(--muted)}
+.big-num .ar{color:var(--volt2)}
+.dz .lead{color:var(--muted)}
+.ul li{color:#2b3644}
+.ul .ico{color:var(--volt-d)}
+.rg{background:#fff;border-color:var(--line-l);box-shadow:0 10px 30px -24px rgba(10,18,32,.4)}
+.rg:hover{background:#fff;border-color:rgba(101,182,50,.6)}
+.rg .bar{background:#edf0ea}
+.rg .bar i{background:linear-gradient(90deg,var(--volt2),#0ea5e9)}
+.rg .c{color:var(--muted)}
+.rg .c strong{color:var(--ink)}
+.rg b small{color:var(--muted)}
+.brands span{border-color:var(--line-l);color:#3b4656;background:#fff}
+
+.ab-r{background:linear-gradient(160deg,#eaf6dc,#f4faee);color:var(--ink);border:1px solid #d7ebc1}
+.ab-r:after{background:radial-gradient(circle,rgba(14,165,233,.14),transparent 65%)}
+.ab-r .sub{color:var(--volt-d)}
+.ab-r li{color:#2b3644;border-bottom-color:rgba(79,152,36,.18)}
+.ab-r li:before{color:var(--volt-d)}
+.ab-r .map{color:var(--volt-d)}
+
+#iletisim{background:linear-gradient(180deg,#f6f8f3,#eef3e8)}
+.ct-l p{color:var(--muted)}
+.cl a,.cl div{background:#fff;border-color:var(--line-l)}
+.cl a:hover{background:#fff;border-color:rgba(101,182,50,.6);box-shadow:0 14px 30px -22px rgba(10,18,32,.4)}
+.cl .i{background:#eaf6dc;color:var(--volt-d)}
+.cl small{color:var(--muted)}
+.cl .ar{color:#9aa5b4}
+.form{border:1px solid var(--line-l);box-shadow:0 30px 60px -40px rgba(10,18,32,.35)}
+.hours{color:var(--muted)}
+.hours .ico{color:var(--volt-d)}
+
+footer{background:#fff;color:#3b4656;border-top:1px solid var(--line-l)}
+.ft h4{color:var(--muted)}
+.ft a{color:#3b4656}
+.ft a:hover{color:var(--volt-d)}
+.ft a.brand{color:var(--ink)}
+.ft p{color:var(--muted)}
+.teks{border:1px solid var(--line-l)}
+.wm{-webkit-text-stroke-color:rgba(10,18,32,.2)}
+.cp{color:#7a8596;border-top-color:var(--line-l)}
+.fab .ph{background:#fff;color:var(--volt-d);border:1px solid var(--line-l)}
+.toast{background:#fff;color:var(--ink)}
+
+
+/* ===== ORTA TON: lacivert vurgu bölümleri ===== */
+:root{--navy:#10294a;--navy-b:#173a63;--navy-c:#1d4677;--nl:rgba(255,255,255,.12);--nm:#a9bbd3}
+/* hero */
+.hero{background:radial-gradient(ellipse 70% 90% at 85% 10%,#1f4f86 0%,transparent 60%),linear-gradient(160deg,#173a63 0%,#10294a 70%);color:#fff}
+.hero:before{background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px)}
+.hero:after{background:radial-gradient(circle,rgba(126,211,33,.26),rgba(56,189,248,.12) 45%,transparent 70%)}
+.chip{background:rgba(255,255,255,.09);border-color:var(--nl);color:#e3ebf5;box-shadow:none}
+.hero h1 .g{background:linear-gradient(92deg,#8fe03a 5%,#c4f37a 50%,#5cc8f5);-webkit-background-clip:text;background-clip:text}
+.hero .lead{color:#c3d1e3}
+.hero .b-ghost{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.25);color:#fff}
+.hero .b-ghost:hover{background:rgba(255,255,255,.14);border-color:#fff}
+.gen-card{border:0;box-shadow:0 40px 80px -30px rgba(3,12,28,.6)}
+.trust{border-top-color:var(--nl)}
+.trust div{border-right-color:var(--nl)}
+.trust div:nth-child(-n+2){border-bottom-color:var(--nl)}
+.trust .ico{color:#8fe03a}
+.trust span{color:var(--nm)}
+/* nav: hero üstünde cam lacivert, kayınca beyaz */
+.nav .in{background:rgba(16,41,74,.55);border-color:var(--nl);color:#fff;box-shadow:none}
+.nav .in .brand small{color:var(--nm)}
+.nav .links a{color:#dbe5f1}
+.nav .links a:hover{background:rgba(255,255,255,.1);color:#fff}
+.nav .burger{background:rgba(255,255,255,.12);color:#fff}
+.nav.scrolled .in{background:rgba(255,255,255,.94);border-color:rgba(10,18,32,.08);color:var(--ink);box-shadow:0 10px 30px -18px rgba(10,18,32,.35)}
+.nav.scrolled .brand small{color:var(--muted)}
+.nav.scrolled .links a{color:#3b4656}
+.nav.scrolled .links a:hover{background:rgba(10,18,32,.05);color:var(--ink)}
+.nav.scrolled .burger{background:rgba(10,18,32,.06);color:var(--ink)}
+/* hizmetler büyük kart */
+.sv.big{background:linear-gradient(150deg,#173a63,#10294a);color:#fff;border:0}
+.sv.big:after{background:radial-gradient(circle,rgba(126,211,33,.32),transparent 65%)}
+.sv.big p{color:#c3d1e3}
+.sv.big .n{color:#4d6a90}
+.sv.big .tags span{border-color:var(--nl);color:#dbe5f1;background:rgba(255,255,255,.05)}
+/* dizel */
+.dz{background:linear-gradient(160deg,#173a63 0%,#10294a 75%);color:#fff}
+.dz:before{background:radial-gradient(ellipse 60% 80% at 100% 0,rgba(56,189,248,.18),transparent 60%),radial-gradient(ellipse 50% 60% at 0 100%,rgba(126,211,33,.16),transparent 60%)}
+.dz .eyb{color:#8fe03a}
+.dz .big-num small{color:var(--nm)}
+.dz .big-num .ar{color:#8fe03a}
+.dz .lead{color:#c3d1e3}
+.dz .ul li{color:#e3ebf5}
+.dz .ul .ico{color:#8fe03a}
+.dz .rg{background:rgba(255,255,255,.06);border-color:var(--nl);box-shadow:none}
+.dz .rg:hover{background:rgba(126,211,33,.1);border-color:rgba(143,224,58,.5)}
+.dz .rg .bar{background:rgba(255,255,255,.1)}
+.dz .rg .bar i{background:linear-gradient(90deg,#8fe03a,#5cc8f5)}
+.dz .rg .c{color:var(--nm)}
+.dz .rg .c strong{color:#fff}
+.dz .rg b small{color:var(--nm)}
+.dz .brands span{border-color:var(--nl);color:#dbe5f1;background:transparent}
+/* kurumsal sağ kart */
+.ab-r{background:linear-gradient(160deg,#173a63,#10294a);color:#fff;border:0}
+.ab-r:after{background:radial-gradient(circle,rgba(56,189,248,.22),transparent 65%)}
+.ab-r .sub{color:#8fe03a}
+.ab-r li{color:#e3ebf5;border-bottom-color:var(--nl)}
+.ab-r li:before{color:var(--nm)}
+.ab-r .map{color:#8fe03a}
+/* footer */
+footer{background:#10294a;color:#dbe5f1;border-top:0}
+.ft h4{color:var(--nm)}
+.ft a{color:#dbe5f1}
+.ft a:hover{color:#8fe03a}
+.ft a.brand{color:#fff}
+.ft a.brand small{color:var(--nm)}
+.ft p{color:var(--nm)}
+.teks{border:0}
+.wm{-webkit-text-stroke-color:rgba(255,255,255,.18)}
+.cp{color:#8396b0;border-top-color:var(--nl)}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 4.5 13.5H11L10 22l8.5-11.5H12L13 2z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.6c.2 2.5 3.4 5.9 6.2 6.3l1.1-1.4-1.9-1-.9.7c-.9-.4-2.2-1.6-2.6-2.6l.7-.9-1-1.9z"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-clip" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h3"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 4.5 3.4 8.4 8 9 4.6-.6 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M9 2v5M15 2v5M6 7h12v4a6 6 0 0 1-12 0zM12 17v5"/></symbol>
+  <symbol id="i-board" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h2M8 11h2M8 15h2M13 7h3M13 11h3M13 15h3"/></symbol>
+  <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M4 16a8 8 0 1 1 16 0"/><path d="m12 16 4-5"/><circle cx="12" cy="16" r="1.3"/></symbol>
+  <symbol id="i-cog" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24"><path d="M3 7h12l3 3-9 6-6-4z"/><path d="M6 14v5M3 19h6M18 10l3-1"/></symbol>
+  <symbol id="i-batt" viewBox="0 0 24 24"><rect x="3" y="7" width="16" height="10" rx="2"/><path d="M21 11v2M11 9l-2 3h4l-2 3"/></symbol>
+  <symbol id="i-siren" viewBox="0 0 24 24"><path d="M6 18v-6a6 6 0 0 1 12 0v6M4 18h16v3H4zM12 2v2M4.5 5.5l1.4 1.4M19.5 5.5l-1.4 1.4"/></symbol>
+  <symbol id="i-gen" viewBox="0 0 24 24"><rect x="2.5" y="7" width="19" height="12" rx="2"/><path d="M6 7V5h5v2M13 10l-2 3h3l-2 3M6 19v2M18 19v2"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14.5a6.5 6.5 0 0 1 3.5 5.5"/></symbol>
+  <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0 5 5L22 14l-8 8-2.3-2.3a4 4 0 0 0-5-5L2 10l8-8z" transform="scale(.9) translate(1.3 1.3)"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3 17 17 3l4 4L7 21z"/><path d="m7 13 2 2M10 10l2 2M13 7l2 2"/></symbol>
+  <symbol id="i-hammer" viewBox="0 0 24 24"><path d="m14 12-8.5 8.5a2.1 2.1 0 0 1-3-3L11 9"/><path d="M15 13 9 7l4-4 2 1 5 5-1 3z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+</svg>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="in">
+    <a href="#top" class="brand"><span class="mk"><img src="/images/img-1-344cb52f.png" alt="" width="128" height="128"></span><span><b>Kastamonu Elektrik</b><small>Teksan Yetkili Bayi</small></span></a>
+    <nav class="links">
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#jeneratorler">Jeneratörler</a>
+      <a href="#dizel">Dizel</a>
+      <a href="#kurumsal">Kurumsal</a>
+      <a href="#referanslar">Referanslar</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+    <a class="cta" href="tel:+905433205037"><svg class="ico"><use href="#i-phone"/></svg>0543 320 50 37</a>
+    <button class="burger" id="burger" aria-label="Menü"><svg class="ico"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+<div class="mm" id="mm">
+  <a href="#hizmetler">Hizmetler</a>
+  <a href="#jeneratorler">Jeneratörler</a>
+  <a href="#dizel">Dizel Jeneratör</a>
+  <a href="#kurumsal">Kurumsal</a>
+  <a href="#referanslar">Referanslar</a>
+  <a href="#iletisim">İletişim</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="w">
+    <div class="hero-g">
+      <div>
+        <span class="chip"><span class="dot"></span>Elektrik Taahhüt &amp; Teksan Yetkili Bayi</span>
+        <h1>Kesintisiz güç,<br><span class="g">güvenli elektrik altyapısı.</span></h1>
+        <p class="lead">Elektrik tesisatı, pano montajı, bina otomasyonu, güvenlik kamerası sistemleriyle Kastamonu'da hizmetinizdeyiz. Teksan yetkili bayisi olarak jeneratör satış ve servisi de sunuyoruz.</p>
+        <div class="btns">
+          <a class="b b-volt" href="https://wa.me/905433205037" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>WhatsApp'tan Yazın</a>
+          <a class="b b-ghost" href="#hizmetler">Hizmetlerimiz<svg class="ico"><use href="#i-arrow"/></svg></a>
+          <a class="b b-ghost" href="/dizel-jenerator/">Dizel Jeneratör<svg class="ico"><use href="#i-arrow-ur"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-v">
+        <div class="gen-card">
+          <span class="lbl">Teksan · Kabinli Dizel</span>
+          <div class="crop"><img src="/images/img-4-b73f56f9.jpg" alt="Teksan kabinli jeneratör" width="907" height="760"></div>
+        </div>
+        <div class="float f1"><span class="i"><svg class="ico"><use href="#i-gen"/></svg></span><div><b>931 model</b><span>9 – 4500 kVA dizel</span></div></div>
+        <div class="float f2"><span class="i"><svg class="ico"><use href="#i-siren"/></svg></span><div><b>7/24</b><span>Acil arıza hattı</span></div></div>
+      </div>
+    </div>
+    <div class="trust">
+      <div><svg class="ico"><use href="#i-siren"/></svg><p><b>7/24 Arıza Hattı</b><span>Merkez ve ilçelerde hızlı müdahale</span></p></div>
+      <div><svg class="ico"><use href="#i-clip"/></svg><p><b>Taahhüt</b><span>Proje ve uygulama</span></p></div>
+      <div><svg class="ico"><use href="#i-pin"/></svg><p><b>Yerinde Keşif</b><span>İhtiyaca göre doğru çözüm</span></p></div>
+      <div><svg class="ico"><use href="#i-shield"/></svg><p><b>Teksan Yetkili</b><span>Satış, kurulum ve servis</span></p></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="t">
+  <span>Elektrik Tesisatı</span><span>Pano &amp; Kompanzasyon</span><span>Endüstriyel Otomasyon</span><span>LED Aydınlatma</span><span>Güvenlik Kamerası</span><span>UPS Sistemleri</span><span>Teksan Jeneratör</span>
+  <span>Elektrik Tesisatı</span><span>Pano &amp; Kompanzasyon</span><span>Endüstriyel Otomasyon</span><span>LED Aydınlatma</span><span>Güvenlik Kamerası</span><span>UPS Sistemleri</span><span>Teksan Jeneratör</span>
+</div></div>
+
+<!-- HİZMETLER -->
+<section id="hizmetler">
+  <div class="w">
+    <div class="sh rv">
+      <div><span class="eyb">Hizmetlerimiz</span><h2>Profesyonel elektrik hizmetleri</h2></div>
+      <p>Projeden uygulamaya, bakımdan arızaya kadar konut, iş yeri ve sanayi tesislerinin tüm elektrik işleri.</p>
+    </div>
+    <div class="bento">
+      <article class="sv big rv"><span class="n">01</span><span class="ic"><svg class="ico"><use href="#i-clip"/></svg></span>
+        <h3>Elektrik Taahhüt</h3><p>Konut, iş yeri ve sanayi tesislerinin elektrik işlerinin projesine uygun uygulanması ve teslimi.</p>
+        <div class="tags"><span>Konut</span><span>İş yeri</span><span>Sanayi tesisi</span><span>Anahtar teslim</span></div></article>
+      <article class="sv rv"><span class="n">02</span><span class="ic"><svg class="ico"><use href="#i-plug"/></svg></span><h3>Tesisat &amp; Pano Kurulumu</h3><p>Bina, iş yeri ve sanayi tesislerinin sıfırdan elektrik kablolaması, dağıtım ve transfer panosu montajı.</p></article>
+      <article class="sv rv"><span class="n">03</span><span class="ic"><svg class="ico"><use href="#i-gauge"/></svg></span><h3>Pano &amp; Kompanzasyon</h3><p>Dağıtım panosu montajı, kompanzasyon sistemlerinin kurulumu ve bakımı.</p></article>
+      <article class="sv rv"><span class="n">04</span><span class="ic"><svg class="ico"><use href="#i-cog"/></svg></span><h3>Endüstriyel Otomasyon</h3><p>Fabrika motor kontrol panoları, sürücü sistemleri ve güvenlik şalteri entegrasyonu.</p></article>
+      <article class="sv rv"><span class="n">05</span><span class="ic"><svg class="ico"><use href="#i-bulb"/></svg></span><h3>Modern LED Aydınlatma</h3><p>Tasarruflu LED aydınlatma projelendirmesi, binalar için dış cephe ve çevre armatür montajı.</p></article>
+      <article class="sv rv"><span class="n">06</span><span class="ic"><svg class="ico"><use href="#i-cam"/></svg></span><h3>Güvenlik Kamerası Sistemleri</h3><p>Ev, iş yeri ve tesisler için güvenlik kamerası keşfi, kurulumu ve bakımı.</p></article>
+      <article class="sv rv"><span class="n">07</span><span class="ic"><svg class="ico"><use href="#i-batt"/></svg></span><h3>UPS Kesintisiz Güç</h3><p>Hassas tıbbi cihazlar, sunucular ve güvenlik kameraları için kesintisiz güç kaynağı kurulumu.</p></article>
+      <article class="sv wide alert rv"><span class="n">08</span><span class="ic"><svg class="ico"><use href="#i-siren"/></svg></span><h3>7/24 Arıza Servisi</h3><p>Elektrik arızalarında Kastamonu merkez ve ilçelerde hızlı müdahale ve onarım.</p></article>
+      <article class="sv gen rv"><span class="n">09</span><span class="ic"><svg class="ico"><use href="#i-gen"/></svg></span>
+        <div><h3>Jeneratör Satış &amp; Bakım</h3><p>Teksan portatif benzinli ve ağır hizmet dizel jeneratörlerin satışı, keşfi, periyodik bakımı ve arıza servisi.</p></div>
+        <a class="b b-dark" href="#jeneratorler">Modelleri Gör<svg class="ico"><use href="#i-arrow"/></svg></a></article>
+    </div>
+  </div>
+</section>
+
+<!-- SÜREÇ -->
+<section class="dark">
+  <div class="w">
+    <div class="sh rv">
+      <div><span class="eyb">Nasıl Çalışıyoruz</span><h2>Keşiften teslime, tek ekip.</h2></div>
+      <p>Her işe yerinde keşifle başlıyor, projesine uygun uyguluyor, teslimden sonra da bakım ve serviste yanınızda oluyoruz.</p>
+    </div>
+    <div class="steps">
+      <div class="st rv"><div class="k">01</div><svg class="ico"><use href="#i-search"/></svg><h3>Yerinde Keşif</h3><p>İhtiyacı yerinde inceler, doğru malzeme ve kapasiteyi belirleriz.</p></div>
+      <div class="st rv"><div class="k">02</div><svg class="ico"><use href="#i-ruler"/></svg><h3>Proje &amp; Teklif</h3><p>Projeye uygun çözüm ve net bir teklif hazırlarız.</p></div>
+      <div class="st rv"><div class="k">03</div><svg class="ico"><use href="#i-hammer"/></svg><h3>Uygulama</h3><p>Uzman ekibimizle doğru malzeme ve işçilikle uygular, teslim ederiz.</p></div>
+      <div class="st rv"><div class="k">04</div><svg class="ico"><use href="#i-wrench"/></svg><h3>Bakım &amp; Servis</h3><p>Periyodik bakım, yedek parça ve mobil servisle destek sürer.</p></div>
+    </div>
+    <div class="why">
+      <div class="rv"><svg class="ico"><use href="#i-users"/></svg><p><b>Uzman Teknik Kadro</b><span>Tesisattan otomasyona her işte deneyimli elektrik ekibi.</span></p></div>
+      <div class="rv"><svg class="ico"><use href="#i-wrench"/></svg><p><b>Satış Sonrası Destek</b><span>Periyodik bakım, yedek parça ve mobil servis ekibi.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<!-- BENZİNLİ -->
+<section id="jeneratorler">
+  <div class="w">
+    <div class="sh rv">
+      <div><span class="eyb">Orijinal Teksan Modelleri</span><h2>Teksan benzinli portatif jeneratörler</h2></div>
+      <p>Müstakil evler, iş yerleri, bağ-bahçe ve şantiyeler için en popüler Teksan modelleri Kastamonu stoklarımızda.</p>
+    </div>
+    <div class="gens" id="gens"></div>
+    <div class="callout rv">
+      <div><h3>Farklı kVA ve dizel jeneratör talepleriniz mi var?</h3><p>İhtiyacınıza uygun modeli birlikte belirleyelim.</p></div>
+      <a class="b b-volt" href="tel:+905433205037"><svg class="ico"><use href="#i-phone"/></svg>0543 320 50 37</a>
+    </div>
+  </div>
+</section>
+
+<!-- DİZEL -->
+<section class="dark dz" id="dizel">
+  <div class="w dz-g">
+    <div class="rv">
+      <span class="eyb">Teksan Dizel Jeneratörler</span>
+      <div class="big-num" style="margin-top:22px">9<span class="ar">→</span>4500<small>kVA</small></div>
+      <h2>Her ihtiyaca uygun dizel jeneratör</h2>
+      <p class="lead">Konuttan sanayi tesisine kadar 931 Teksan dizel jeneratör modelinin teknik özelliklerini inceleyin, ihtiyacınıza uygun olanı birlikte seçelim.</p>
+      <ul class="ul">
+        <li><svg class="ico"><use href="#i-check"/></svg>Perkins, Baudouin, Cummins, Doosan, Hyundai, Mitsubishi motor seçenekleri</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Süper sessiz kabin ve ATS (otomatik transfer) seçenekleri</li>
+        <li><svg class="ico"><use href="#i-check"/></svg>Yerinde keşif, kurulum, periyodik bakım ve 7/24 servis</li>
+      </ul>
+      <a class="b b-volt" href="/dizel-jenerator/">Tüm 931 modeli incele<svg class="ico"><use href="#i-arrow-ur"/></svg></a>
+    </div>
+    <div class="ranges rv">
+      <a class="rg" href="/dizel-jenerator/?guc=0-45"><b>9 – 45 <small>kVA</small></b><span class="bar"><i style="width:18%"></i></span><span class="c"><strong>91</strong> model</span></a>
+      <a class="rg" href="/dizel-jenerator/?guc=46-179"><b>46 – 179 <small>kVA</small></b><span class="bar"><i style="width:29%"></i></span><span class="c"><strong>141</strong> model</span></a>
+      <a class="rg" href="/dizel-jenerator/?guc=180-499"><b>180 – 499 <small>kVA</small></b><span class="bar"><i style="width:42%"></i></span><span class="c"><strong>205</strong> model</span></a>
+      <a class="rg" href="/dizel-jenerator/?guc=500-99999"><b>500+ <small>kVA</small></b><span class="bar"><i style="width:100%"></i></span><span class="c"><strong>494</strong> model</span></a>
+      <div class="brands"><span>Perkins</span><span>Baudouin</span><span>Cummins</span><span>Doosan</span><span>Hyundai</span><span>Mitsubishi</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- KURUMSAL -->
+<section id="kurumsal">
+  <div class="w ab">
+    <div class="ab-l rv">
+      <span class="eyb">Kurumsal</span>
+      <h2>Kastamonu'nun güvenilir elektrik çözüm ortağı</h2>
+      <p>Kastamonu Elektrik, elektrik altyapısı, pano montajı, bina otomasyonu ve jeneratör sistemleri alanında uzman kadrosuyla bölge halkına ve sanayicilerine hizmet vermektedir.</p>
+      <p>Elektrik tesisatı ve pano işlerinden otomasyona, aydınlatmadan güvenlik sistemlerine kadar her işte doğru malzeme ve işçilikle çalışıyoruz. Teksan yetkili bayisi olarak portatif ve sanayi tipi jeneratörlerde de satış, kurulum ve servis sunuyoruz.</p>
+      <div class="ab-f">
+        <div><svg class="ico"><use href="#i-users"/></svg><b>Uzman Teknik Kadro</b><span>Tesisattan otomasyona her işte deneyimli elektrik ekibi.</span></div>
+        <div><svg class="ico"><use href="#i-wrench"/></svg><b>Satış Sonrası Destek</b><span>Periyodik bakım, yedek parça ve mobil servis ekibi.</span></div>
+      </div>
+    </div>
+    <div class="ab-r rv">
+      <h3>Hizmet Alanlarımız</h3>
+      <p class="sub">Kastamonu Merkez ve Tüm İlçeler</p>
+      <ol>
+        <li>Bina, Müstakil Ev &amp; Tesis Elektrik Tesisatı</li>
+        <li>Dağıtım Panosu &amp; Kompanzasyon Sistemleri</li>
+        <li>Bina ve Endüstriyel Otomasyon</li>
+        <li>LED Aydınlatma ve Güvenlik Kamerası Sistemleri</li>
+        <li>UPS Kesintisiz Güç Kaynakları ve Akü Bakımları</li>
+        <li>Teksan Jeneratör Satış, Kurulum ve ATS Montajı</li>
+      </ol>
+      <a class="map" href="https://www.google.com/maps/dir//Kastamonu+Elektrik/data=!4m8!4m7!1m0!1m5!1m1!1s0x4084fbefc2a63639:0x333e6434db04bd83!2m2!1d33.7793298!2d41.4044005" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg>Candaroğulları Mahallesi · Harita ve Yol Tarifi<svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- REFERANSLAR -->
+<section class="refs" id="referanslar">
+  <div class="w">
+    <div class="sh rv">
+      <div><span class="eyb">Referanslar</span><h2>Bize güvenenler</h2></div>
+      <p>Güvenerek devamlı olarak birlikte çalıştığımız bazı kurum ve markalar.</p>
+    </div>
+  </div>
+  <div class="mq" id="mq1"></div>
+  <div class="mq rev" id="mq2"></div>
+</section>
+
+<!-- İLETİŞİM -->
+<section class="dark" id="iletisim">
+  <div class="w ct-g">
+    <div class="ct-l rv">
+      <span class="eyb">İletişim</span>
+      <h2>Bir telefon kadar yakınız.</h2>
+      <p>Keşif, teklif veya arıza için bize ulaşın; en kısa sürede dönüş yapalım.</p>
+      <div class="cl">
+        <a href="tel:+905433205037"><span class="i"><svg class="ico"><use href="#i-phone"/></svg></span><span><small>Mobil / WhatsApp</small><b>0543 320 50 37</b></span><svg class="ico ar"><use href="#i-arrow-ur"/></svg></a>
+        <a href="tel:+903662150777"><span class="i"><svg class="ico"><use href="#i-phone"/></svg></span><span><small>Sabit Hat</small><b>0366 215 07 77</b></span><svg class="ico ar"><use href="#i-arrow-ur"/></svg></a>
+        <a href="mailto:kastamonuelektrik@gmail.com"><span class="i"><svg class="ico"><use href="#i-mail"/></svg></span><span><small>E-posta</small><b>kastamonuelektrik@gmail.com</b></span><svg class="ico ar"><use href="#i-arrow-ur"/></svg></a>
+        <a href="https://www.google.com/maps/dir//Kastamonu+Elektrik/data=!4m8!4m7!1m0!1m5!1m1!1s0x4084fbefc2a63639:0x333e6434db04bd83!2m2!1d33.7793298!2d41.4044005" target="_blank" rel="noopener"><span class="i"><svg class="ico"><use href="#i-pin"/></svg></span><span><small>Adres · Yol Tarifi</small><b style="font-size:16px">Candaroğulları Mah., Alparslan Türkeş Blv., Ege Apt. No:31/A, Kastamonu Merkez</b></span><svg class="ico ar"><use href="#i-arrow-ur"/></svg></a>
+        <a href="https://share.google/bpid9f083nUVyaiIb" target="_blank" rel="noopener"><span class="i"><svg class="ico"><use href="#i-star"/></svg></span><span><small>Google</small><b>İşletme kartımızı görüntüleyin</b></span><svg class="ico ar"><use href="#i-arrow-ur"/></svg></a>
+      </div>
+      <div class="hours"><svg class="ico"><use href="#i-clock"/></svg>Pazartesi – Cumartesi · 08:30 – 19:00</div>
+    </div>
+    <form class="form rv" id="form">
+      <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+      <h3>Teklif &amp; Keşif Talebi</h3>
+      <p>Formu doldurun, sizi arayalım.</p>
+      <div class="fg">
+        <div class="fl"><label for="ad">Ad Soyad</label><input id="ad" name="Ad Soyad" autocomplete="name" required placeholder="Adınız Soyadınız"></div>
+        <div class="fl"><label for="tel">Telefon</label><input id="tel" name="Telefon" autocomplete="tel" type="tel" required placeholder="05xx xxx xx xx"></div>
+        <div class="fl full"><label for="konu">Konu</label>
+          <select id="konu" name="İlgilenilen Model / Hizmet">
+            <option>Elektrik Tesisatı &amp; Pano İşleri</option>
+            <option>Elektrik Taahhüt / Proje</option>
+            <option>Elektrik Arıza ve Bakım</option>
+            <option>Otomasyon, Aydınlatma veya Güvenlik Kamerası</option>
+            <option>Teksan Mini Jeneratör</option>
+            <option>Teksan Dizel Jeneratör</option>
+            <option>Yerinde Keşif Talebi</option>
+            <option>Diğer</option>
+          </select></div>
+        <div class="fl full"><label for="msg">Mesajınız</label><textarea id="msg" name="Mesaj" placeholder="Kısaca ihtiyacınızı yazın…"></textarea></div>
+      </div>
+      <button class="b b-volt" type="submit">Talebi Gönder<svg class="ico"><use href="#i-arrow"/></svg></button>
+      <p class="note">Bilgileriniz yalnızca talebinize dönüş yapmak için kullanılır.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="w">
+    <div class="ft">
+      <div>
+        <a href="#top" class="brand"><span class="mk"><img src="/images/img-1-344cb52f.png" alt="" width="128" height="128"></span><span><b>Kastamonu Elektrik</b><small>Elektrik Taahhüt</small></span></a>
+        <p>Elektrik tesisatı, pano, otomasyon, aydınlatma, güvenlik kamerası ve Teksan jeneratör çözümleri.</p>
+        <span class="teks"><img src="/images/logo-teksan.webp" alt="Teksan" width="317" height="72"><span>Yetkili Bayi</span></span>
+      </div>
+      <div><h4>Hizmetler</h4><a href="#hizmetler">Elektrik Taahhüt</a><a href="#hizmetler">Tesisat &amp; Pano</a><a href="#hizmetler">Otomasyon</a><a href="#hizmetler">Aydınlatma &amp; Kamera</a><a href="#hizmetler">7/24 Arıza</a></div>
+      <div><h4>Jeneratör</h4><a href="#jeneratorler">Benzinli Portatif</a><a href="/dizel-jenerator/">Dizel Jeneratörler</a><a href="#iletisim">Bakım &amp; Servis</a></div>
+      <div><h4>İletişim</h4><a href="tel:+905433205037">0543 320 50 37</a><a href="tel:+903662150777">0366 215 07 77</a><a href="mailto:kastamonuelektrik@gmail.com">E-posta gönder</a><a href="https://wa.me/905433205037">WhatsApp</a></div>
+    </div>
+    <div class="wm" aria-label="Kastamonu Elektrik">KASTAMONU ELEKTR<span class="idot" data-c="İ">I</span>K</div>
+    <div class="cp"><span>© 2026 Kastamonu Elektrik. Tüm hakları saklıdır.</span><span>Pazartesi – Cumartesi · 08:30 – 19:00</span></div>
+  </div>
+</footer>
+
+<div class="fab">
+  <a class="ph" href="tel:+905433205037" aria-label="Ara"><svg class="ico"><use href="#i-phone"/></svg></a>
+  <a class="wa" href="https://wa.me/905433205037" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico"><use href="#i-wa"/></svg></a>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const B='/images/';
+const G=[
+ ['TM 2800','Benzinli Mini Serisi','img-mw9mbxxfxffc.webp','2.8','2.5 kVA / 2500 W','6.5 HP (196 cc)','İpli Manuel','15 Litre','45.8 kg'],
+ ['TM 3300EX','AVR Regülatörlü','img-mw9mh1lvodaq.webp','3.3','3.0 kVA / 3000 W','7.0 HP (208 cc)','Elektrikli Marş + İpli','15 Litre','57.3 kg'],
+ ['TM 6600EX','Elektrikli Marşlı','img-mw9mlqtd5rbb.webp','6.6','6.0 kVA / 6000 W','15.0 HP (439 cc)','Elektrikli Marş + İpli','25 Litre','97.4 kg'],
+ ['TM 8300EX','Üst Segment','img-mw9msgcsos6n.webp','8.3','7.5 kVA / 7500 W','17.0 HP (459 cc)','Elektrikli Marş + İpli','25 Litre','102.5 kg']];
+document.getElementById('gens').innerHTML=G.map(g=>`<article class="gc rv"><div class="im"><span class="tag">${g[1]}</span><img src="${B+g[2]}" alt="Teksan ${g[0].replace(' ','')} Benzinli Jeneratör"></div><div class="bd"><h3>${g[0]}</h3><div class="pw"><b>${g[3]}</b><span>kVA maks.</span></div><dl><dt>Sürekli güç</dt><dd>${g[4]}</dd><dt>Motor</dt><dd>${g[5]}</dd><dt>Marş</dt><dd>${g[6]}</dd><dt>Yakıt deposu</dt><dd>${g[7]}</dd><dt>Ağırlık</dt><dd>${g[8]}</dd></dl><a class="b b-dark" href="#iletisim" data-m="${g[0]}">Fiyat &amp; Stok Bilgisi Al<svg class="ico"><use href="#i-arrow"/></svg></a></div></article>`).join('');
+document.querySelectorAll('[data-m]').forEach(a=>a.addEventListener('click',()=>{document.getElementById('konu').value='Teksan Mini Jeneratör';document.getElementById('msg').value='Teksan '+a.dataset.m+' için fiyat ve stok bilgisi almak istiyorum.'}));
+
+const R=[['Kastamonu Belediyesi','img-11-2bb30119.webp'],['Küre Belediyesi','img-12-3a9c141c.webp'],['Kastamonu Adliyesi','img-mwacrv297mh9.webp'],['Araç Açık Ceza İnfaz Kurumu','img-mwacqt2ann5o.webp'],['Karabük İl Emniyet Müdürlüğü','img-mwacuo9hcz96.webp'],['Karabük İl Sağlık Müdürlüğü','img-mwacya3dq2cj.webp'],['Kastamonu Özel Anadolu Hastanesi','img-mwacqh0q4e2u.webp'],['Celepciler Beton Yapı Elemanları','img-9-37cf5811.webp'],['Dekast Endüstri','img-mwacf19gn5br.webp'],['Casmoni Tekstil','img-13-dbbf01d5.webp'],['Aşçı İhsan Usta','img-570fceb7ac.webp'],['Yapıkur İnşaat','img-4b86d4b123.webp']];
+const tile=r=>`<div class="lg" title="${r[0]}"><img src="${B+r[1]}" alt="${r[0]} logosu"><span>${r[0]}</span></div>`;
+const row=(el,list)=>{const h=list.map(tile).join('');el.innerHTML=`<div class="t">${h}</div><div class="t" aria-hidden="true">${h}</div>`};
+row(document.getElementById('mq1'),R.slice(0,6));row(document.getElementById('mq2'),R.slice(6));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>40),{passive:true});
+const mm=document.getElementById('mm'),bg=document.getElementById('burger');
+bg.onclick=()=>{const on=mm.classList.toggle('on');bg.innerHTML=`<svg class="ico"><use href="#i-${on?'x':'menu'}"/></svg>`};
+mm.querySelectorAll('a').forEach(a=>a.onclick=()=>{mm.classList.remove('on');bg.innerHTML='<svg class="ico"><use href="#i-menu"/></svg>'});
+
+const t=document.getElementById('toast');
+function toast(m,ms){t.textContent=m;t.classList.add('on');clearTimeout(toast._t);toast._t=setTimeout(()=>t.classList.remove('on'),ms||4000)}
+const KEY='f53ce1e0-145e-4e07-b80e-0fc2e2067e3e';
+document.getElementById('form').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,btn=f.querySelector('[type=submit]'),orig=btn.innerHTML;
+ const data=Object.fromEntries(new FormData(f));if(data.botcheck){f.reset();toast('Mesajınız tarafımıza iletildi. Teşekkür ederiz!');return}delete data.botcheck;
+ btn.disabled=true;btn.style.opacity='.7';btn.textContent='Gönderiliyor...';let ok=false;const c=new AbortController(),tm=setTimeout(()=>c.abort(),15000);
+ try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(Object.assign({access_key:KEY,subject:'Web Sitesi İletişim Formu',from_name:'Kastamonu Elektrik Web Sitesi'},data)),signal:c.signal});const j=await r.json();ok=!!(r.ok&&j.success)}catch(err){ok=false}finally{clearTimeout(tm)}
+ btn.disabled=false;btn.style.opacity='';btn.innerHTML=orig;
+ if(ok){f.reset();toast('Mesajınız tarafımıza iletildi. Teşekkür ederiz!')}else toast('Gönderilemedi. Lütfen tekrar deneyin ya da 0543 320 50 37 numarasından bize ulaşın.',7000)});
+</script>
+</body>
+</html>
